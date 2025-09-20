@@ -1,0 +1,150 @@
+/* :root {
+  --gjs-primary-color: #e8eaee;
+  --gjs-secondary-color: rgba(46, 46, 46, 0.7);
+  --gjs-tertiary-color: #ffffff;
+  --gjs-quaternary-color: #000;
+} */
+
+/* -------------------- */
+
+.gjs-pn-panel {
+  position: relative;
+}
+
+.row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+.column {
+  min-height: 75px;
+  flex-grow: 1;
+  flex-basis: 100%;
+  overflow: auto;
+}
+
+.editor-clm {
+  display: flex;
+  flex-direction: column;
+}
+
+.gjs-cv-canvas {
+  width: 100%;
+  height: 100%;
+  top: 0;
+}
+
+/* Theming */
+.gjs-one-bg {
+  background-color: #132a3a;
+}
+
+.gjs-two-color {
+  color: #10d48e;
+}
+
+.gjs-three-bg {
+  background-color: #10d48e;
+  color: white;
+}
+
+.gjs-four-color,
+.gjs-four-color-h:hover {
+  color: #1e8fe1;
+}
+
+/* -------------------- */
+
+.panel__top {
+  padding: 0;
+  width: 100%;
+  display: flex;
+  position: initial;
+  justify-content: center;
+  justify-content: space-between;
+}
+
+.panel__basic-actions {
+  position: initial;
+}
+
+.editor-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  height: '100%';
+}
+
+.editor-canvas {
+  flex-grow: 1;
+}
+
+.panel__right {
+  flex-basis: 230px;
+  position: relative;
+  overflow-y: auto;
+}
+
+.panel__switcher {
+  position: initial;
+}
+
+.panel__devices {
+  position: initial;
+}
+
+/* --------Grid Styles -------- */
+
+/* General Styles for the Grid Container */
+.grid-container {
+  display: grid;
+  gap: 10px; /* Adjust the spacing between grid items as needed */
+}
+
+/* General Styles for Grid Items */
+.grid-item {
+  padding: 20px; /* Adjust the padding for spacing inside each item */
+  border: 1px solid #ccc; /* Optional border for visual separation */
+  background-color: #f9f9f9; /* Background color for the grid items */
+  box-sizing: border-box; /* Ensure padding and border are included in the element's total width and height */
+}
+
+/* Layout Styles */
+
+/* One Column Layout */
+#one-column .grid-container {
+  grid-template-columns: 1fr; /* Single column layout */
+}
+
+/* Two Column Layout */
+#two-column .grid-container {
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+}
+
+/* Three Column Layout */
+#three-column .grid-container {
+  grid-template-columns: 1fr 1fr 1fr; /* Three equal columns */
+}
+
+/* Four Column Layout */
+#four-column .grid-container {
+  grid-template-columns: 1fr 1fr 1fr 1fr; /* Four equal columns */
+}
+
+/* Sidebar Left Layout */
+#sidebar-left .grid-container {
+  grid-template-columns: 30% 1fr; /* Sidebar on the left, main content on the right */
+}
+
+/* Sidebar Right Layout */
+#sidebar-right .grid-container {
+  grid-template-columns: 1fr 30%; /* Main content on the left, sidebar on the right */
+}
+
+/* Sidebar Specific Styles */
+.sidebar {
+  background-color: #e0e0e0; /* Background color for the sidebar */
+}

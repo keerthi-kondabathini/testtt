@@ -1,0 +1,127 @@
+{
+  "cookies": [
+    {
+      "name": "CLID",
+      "value": "0bdd1bdad2654a8ba27cc90ba657a117.20250920.20260920",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1789871900.658872,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1t0iwqf%5E2%5Efzh%5E0%5E2089",
+      "domain": ".erpz.in",
+      "path": "/",
+      "expires": 1789871900,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "216EC9775BCB68EC3EE8DF1A5A2369B7",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1792031902.108415,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1758940702.108521,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "216EC9775BCB68EC3EE8DF1A5A2369B7",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1792031902.108577,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "216EC9775BCB68EC3EE8DF1A5A2369B7",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1792031901.218379,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1758940701.218491,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1758336501.218567,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clsk",
+      "value": "1xi1x8g%5E1758335902245%5E1%5E1%5Ee.clarity.ms%2Fcollect",
+      "domain": ".erpz.in",
+      "path": "/",
+      "expires": 1758422302,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://staging.erpz.in",
+      "localStorage": [
+        {
+          "name": "appTheme",
+          "value": "PureLightTheme"
+        },
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3ZTM5ZjFiMTU4NTRmYzNjYzJmYmM1NiIsImVtYWlsIjoic3Jpbml2YXNAeW9wbWFpbC5jb20iLCJpYXQiOjE3NTgzMzU5MDQsImV4cCI6MTc1ODkzNTkwNH0.Urjo3xuOW-s1s7hGbBiH42usVkKyCVovcqIwZtTsFj0"
+        },
+        {
+          "name": "deviceId",
+          "value": "8755eb8c-c20e-4798-9da6-9108d6096ea1"
+        },
+        {
+          "name": "workspace",
+          "value": "windstream"
+        }
+      ]
+    }
+  ]
+}
